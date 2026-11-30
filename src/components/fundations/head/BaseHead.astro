@@ -9,9 +9,10 @@ interface Props {
   seo: HomeContent["seo"];
   preview?: boolean;
   noindex?: boolean;
+  canonicalPath?: string;
 }
 
-const { seo, preview = false, noindex = false } = Astro.props;
+const { seo, preview = false, noindex = false, canonicalPath } = Astro.props;
 ---
 
 <Meta />
@@ -22,6 +23,7 @@ const { seo, preview = false, noindex = false } = Astro.props;
   imageAlt={seo.ogImageAlt}
   preview={preview}
   noindex={noindex}
+  canonicalPath={canonicalPath}
 />
 <Fonts />
 <Favicons />

@@ -9,14 +9,20 @@ import type { HomeContent } from "@/lib/types";
 interface Props {
   content: HomeContent;
   noindex?: boolean;
+  canonicalPath?: string;
 }
 
-const { content, noindex = false } = Astro.props;
+const { content, noindex = false, canonicalPath } = Astro.props;
 ---
 
 <html lang="fr">
   <head>
-    <BaseHead seo={content.seo} preview={isPreview} noindex={noindex} />
+    <BaseHead
+      seo={content.seo}
+      preview={isPreview}
+      noindex={noindex}
+      canonicalPath={canonicalPath}
+    />
   </head>
   <body class="flex min-h-svh flex-col" id="top">
     <a

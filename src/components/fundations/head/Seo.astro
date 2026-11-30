@@ -6,12 +6,21 @@ interface Props {
   imageAlt: string;
   preview?: boolean;
   noindex?: boolean;
+  canonicalPath?: string;
 }
 
-const { title, description, image, imageAlt, preview = false, noindex = false } = Astro.props;
+const {
+  title,
+  description,
+  image,
+  imageAlt,
+  preview = false,
+  noindex = false,
+  canonicalPath,
+} = Astro.props;
 const blockIndexing = preview || noindex;
 const site = Astro.site ?? new URL("https://www.litalique-studio-graphique.fr");
-const canonical = new URL(Astro.url.pathname, site);
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, site);
 const ogImage = new URL(image, site);
 
 const schema = {

@@ -44,7 +44,8 @@ export default defineConfig({
       },
     ],
   },
-  integrations: [sitemap()],
+  // /home is the Storyblok visual-editor URL, not a second public page.
+  integrations: [sitemap({ filter: (page) => !/\/home\/?$/.test(page) })],
   vite: {
     plugins: [tailwindcss()],
   },

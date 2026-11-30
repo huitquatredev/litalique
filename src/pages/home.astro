@@ -1,0 +1,21 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import HomeSections from "@/components/home/HomeSections.astro";
+import { getHomeContent } from "@/lib/content";
+
+// Storyblok opens the visual editor at /home (space domain + story slug).
+// Render the same page there, canonicalise to / and keep it out of search.
+export const prerender = import.meta.env.IS_PREVIEW !== "TRUE";
+
+if (import.meta.env.IS_PREVIEW !== "TRUE") {
+  Astro.response.headers.set("Cache-Control", "s-maxage=60, stale-while-revalidate=300");
+} else {
+  Astro.response.headers.set("Cache-Control", "no-store");
+}
+
+const content = await getHomeContent();
+---
+
+<BaseLayout content={content} noindex canonicalPath="/">
+  <HomeSections content={content} />
+</BaseLayout>
