@@ -1,1 +1,0 @@
-[    2371ms] [WARNING] [Storyblok] `window.StoryblokBridge` is deprecated and will be removed in a future version. Use `loadStoryblokBridge` from `@storyblok/live-preview` instead. @ http://127.0.0.1:4339/@vite/client:364
