@@ -1,0 +1,20 @@
+@theme {
+  /* L'italique palette: warm paper, deep green ink, orange accent. */
+  --color-background: #f6f5ef;
+  --color-foreground: #082b2a;
+  --color-card: #fbfaf6;
+  --color-muted: #ece9df;
+  --color-muted-foreground: #4f5f5c;
+  --color-border: #d9d5c9;
+  --color-accent: #ff7842;
+  --color-accent-soft: #ffe3d5;
+  --color-accent-strong: #b93f12;
+  --color-green: #116b57;
+  --color-green-soft: #dcece4;
+  --color-ink: #001f1a;
+
+  /* Kept for the shared Astro components. */
+  --color-primary: #ff7842;
+  --color-primary-foreground: #082b2a;
+  --color-ring: #b93f12;
+}

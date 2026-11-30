@@ -1,0 +1,46 @@
+---
+import CtaLink from "@/components/fundations/elements/CtaLink.astro";
+import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  testimonials: HomeContent["testimonials"];
+}
+
+const { testimonials } = Astro.props;
+---
+
+<section aria-labelledby="testimonials-title" class="py-20 sm:py-28 lg:py-36">
+  <div class="shell">
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-5">
+        <SectionHeading id="testimonials-title" title={testimonials.title} class="display-lg" />
+      </div>
+      <p class="body-lg max-w-xl text-muted-foreground lg:col-span-5 lg:col-start-8">
+        {testimonials.intro}
+      </p>
+    </div>
+
+    <ul class="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:mt-16">
+      {
+        testimonials.items.map((item) => (
+          <li class="border-t border-border pt-6">
+            <figure class="flex h-full flex-col">
+              <blockquote class="body-lg max-w-prose text-pretty">
+                {item.quote}
+              </blockquote>
+              <figcaption class="mt-6 body-sm">
+                <span class="block font-medium">{item.name}</span>
+                <span class="mt-1 block text-muted-foreground">{item.role}</span>
+              </figcaption>
+            </figure>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-10 flex justify-start">
+      <CtaLink link={testimonials.cta} variant="outline" size="sm" />
+    </div>
+  </div>
+</section>

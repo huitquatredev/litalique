@@ -1,0 +1,83 @@
+---
+import { Image } from "astro:assets";
+import { imageDimensions, imageSource } from "@/lib/content";
+
+interface Props {
+  src: string;
+  alt: string;
+  widths?: number[];
+  sizes?: string;
+  width?: number;
+  height?: number;
+  loading?: "eager" | "lazy";
+  fetchpriority?: "high" | "low" | "auto";
+  fit?: "cover" | "contain" | "fill" | "inside" | "outside";
+  class?: string;
+}
+
+const {
+  src,
+  alt,
+  widths,
+  sizes,
+  width,
+  height,
+  loading = "lazy",
+  fetchpriority,
+  fit,
+  class: className,
+} = Astro.props;
+
+const resolved = imageSource(src);
+const fallbackWidth = width ?? widths?.[widths.length - 1] ?? 1200;
+const fallbackHeight = height ?? Math.round(fallbackWidth * 0.75);
+
+const remote = typeof resolved === "string" ? resolved : null;
+const remoteMeta = remote ? imageDimensions(remote) : null;
+const intrinsicWidth = remoteMeta?.width ?? width ?? fallbackWidth;
+const intrinsicHeight = remoteMeta?.height ?? height ?? fallbackHeight;
+const isStoryblok =
+  remote?.startsWith("https://a.storyblok.com/") && !remote.endsWith(".svg");
+
+const storyblokUrl = (url: string, width: number) =>
+  `${url}/m/${width}x0/filters:quality(82):format(webp)`;
+
+const remoteSrc: string | null =
+  remote && isStoryblok && widths?.length
+    ? storyblokUrl(remote, widths[widths.length - 1])
+    : remote;
+const remoteSrcset: string | undefined =
+  remote && isStoryblok && widths?.length
+    ? widths.map((entry) => `${storyblokUrl(remote, entry)} ${entry}w`).join(", ")
+    : undefined;
+---
+
+{
+  typeof resolved === "string" ? (
+    <img
+      src={remoteSrc ?? resolved}
+      srcset={remoteSrcset}
+      alt={alt}
+      width={intrinsicWidth}
+      height={intrinsicHeight}
+      sizes={sizes}
+      loading={loading}
+      fetchpriority={fetchpriority}
+      decoding="async"
+      class={className}
+    />
+  ) : (
+    <Image
+      src={resolved}
+      alt={alt}
+      widths={widths}
+      sizes={sizes}
+      width={width ?? (widths ? undefined : fallbackWidth)}
+      height={height ?? (widths ? undefined : fallbackHeight)}
+      loading={loading}
+      fetchpriority={fetchpriority}
+      fit={fit}
+      class={className}
+    />
+  )
+}

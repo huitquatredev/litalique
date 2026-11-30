@@ -1,0 +1,156 @@
+---
+import SmartImage from "@/components/fundations/elements/SmartImage.astro";
+import { isExternal } from "@/lib/content";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  nav: HomeContent["nav"];
+}
+
+const { nav } = Astro.props;
+---
+
+<header class="sticky top-0 z-50 bg-background/90 backdrop-blur-md">
+  <div class="shell flex h-20 items-center justify-between gap-6">
+    <a
+      href="/"
+      class="relative -ml-1 flex shrink-0 items-center rounded-sm p-1 transition-opacity duration-200 hover:opacity-70"
+      aria-label="L'italique - Studio graphique, accueil"
+    >
+      <SmartImage
+        src={nav.logo}
+        alt={nav.logoAlt}
+        width={160}
+        height={85}
+        loading="eager"
+        fit="contain"
+        class="h-12 w-auto object-contain sm:h-16"
+      />
+    </a>
+
+    <nav aria-label="Navigation principale" class="hidden lg:block">
+      <ul class="flex items-center gap-7">
+        {
+          nav.links.map((link) => (
+            <li>
+              <a
+                href={link.href}
+                class="body-sm font-medium transition-colors duration-200 hover:text-accent-strong"
+                target={isExternal(link.href) && link.href.startsWith("http") ? "_blank" : undefined}
+                rel={
+                  isExternal(link.href) && link.href.startsWith("http")
+                    ? "noopener noreferrer"
+                    : undefined
+                }
+              >
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-4">
+      <a
+        href={nav.cta.href}
+        class="hidden rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background sm:inline-flex"
+      >
+        {nav.cta.label}
+      </a>
+
+      <button
+        type="button"
+        data-menu-open
+        aria-haspopup="dialog"
+        aria-controls="mobile-menu"
+        class="inline-flex items-center gap-2 rounded-full border border-foreground/25 px-4 py-2.5 text-sm font-medium transition-colors duration-200 hover:border-foreground lg:hidden"
+      >
+        <span aria-hidden="true" class="flex w-4 flex-col gap-1">
+          <span class="h-px w-full bg-current"></span>
+          <span class="h-px w-full bg-current"></span>
+        </span>
+        Menu
+      </button>
+    </div>
+  </div>
+
+  <dialog
+    id="mobile-menu"
+    data-menu
+    aria-label="Menu principal"
+    class="m-0 h-dvh max-h-none w-full max-w-none bg-background p-0 text-foreground backdrop:bg-foreground/50 lg:hidden"
+  >
+    <div class="shell flex min-h-dvh flex-col pb-10">
+      <div class="flex h-20 shrink-0 items-center justify-between">
+        <a href="/" aria-label="L'italique - Studio graphique, accueil">
+          <SmartImage
+            src={nav.logo}
+            alt={nav.logoAlt}
+            width={160}
+            height={85}
+            fit="contain"
+            class="h-12 w-auto object-contain"
+          />
+        </a>
+        <button
+          type="button"
+          data-menu-close
+          class="rounded-full border border-foreground/25 px-4 py-2.5 text-sm font-medium transition-colors duration-200 hover:border-foreground"
+        >
+          Fermer
+        </button>
+      </div>
+
+      <nav aria-label="Navigation mobile" class="mt-14">
+        <ul class="flex flex-col gap-2">
+          {
+            nav.links.map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  class="display-lg block py-2 transition-colors duration-200 hover:text-accent-strong"
+                  target={isExternal(link.href) && link.href.startsWith("http") ? "_blank" : undefined}
+                  rel={
+                    isExternal(link.href) && link.href.startsWith("http")
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <div class="mt-auto flex flex-col gap-4 pt-12">
+        <a
+          href={nav.cta.href}
+          class="inline-flex w-full items-center justify-center rounded-full bg-accent px-6 py-4 text-base font-medium text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background"
+        >
+          {nav.cta.label}
+        </a>
+        <p class="body-xs text-muted-foreground">
+          L'italique - Studio graphique · Le Thor, Provence
+        </p>
+      </div>
+    </div>
+  </dialog>
+</header>
+
+<script>
+  const menu = document.querySelector<HTMLDialogElement>("[data-menu]");
+  const open = document.querySelector<HTMLButtonElement>("[data-menu-open]");
+  const close = document.querySelector<HTMLButtonElement>("[data-menu-close]");
+
+  open?.addEventListener("click", () => menu?.showModal());
+  close?.addEventListener("click", () => menu?.close());
+  menu?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => menu.close()));
+  menu?.addEventListener("close", () => open?.focus());
+
+  matchMedia("(min-width: 64rem)").addEventListener("change", (event) => {
+    if (event.matches) menu?.close();
+  });
+</script>

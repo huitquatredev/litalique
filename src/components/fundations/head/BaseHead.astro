@@ -1,0 +1,27 @@
+---
+import Seo from "@/components/fundations/head/Seo.astro";
+import Meta from "@/components/fundations/head/Meta.astro";
+import Fonts from "@/components/fundations/head/Fonts.astro";
+import Favicons from "@/components/fundations/head/Favicons.astro";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  seo: HomeContent["seo"];
+  preview?: boolean;
+  noindex?: boolean;
+}
+
+const { seo, preview = false, noindex = false } = Astro.props;
+---
+
+<Meta />
+<Seo
+  title={seo.title}
+  description={seo.description}
+  image={seo.ogImage}
+  imageAlt={seo.ogImageAlt}
+  preview={preview}
+  noindex={noindex}
+/>
+<Fonts />
+<Favicons />

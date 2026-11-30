@@ -1,0 +1,72 @@
+---
+import CtaLink from "@/components/fundations/elements/CtaLink.astro";
+import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import SmartImage from "@/components/fundations/elements/SmartImage.astro";
+import { isExternal } from "@/lib/content";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  articles: HomeContent["articles"];
+}
+
+const { articles } = Astro.props;
+---
+
+<section id="articles" aria-labelledby="articles-title" class="py-20 sm:py-28 lg:py-36">
+  <div class="shell">
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-5">
+        <SectionHeading id="articles-title" title={articles.title} class="display-lg" />
+      </div>
+      <p class="body-lg max-w-2xl text-muted-foreground lg:col-span-4 lg:col-start-7">
+        {articles.intro}
+      </p>
+      <div class="lg:col-span-2 lg:col-start-11 lg:justify-self-end">
+        <CtaLink link={articles.cta} variant="outline" size="sm" />
+      </div>
+    </div>
+
+    <ul class="mt-12 grid gap-5 md:grid-cols-3 lg:mt-16">
+      {
+        articles.items.map((item) => (
+          <li>
+            <article class="group h-full overflow-hidden rounded-2xl bg-card">
+              <a
+                href={item.href}
+                target={isExternal(item.href) ? "_blank" : undefined}
+                rel={isExternal(item.href) ? "noopener noreferrer" : undefined}
+                class="flex h-full flex-col"
+              >
+                <div class="aspect-[16/10] overflow-hidden bg-muted">
+                  <SmartImage
+                    src={item.image}
+                    alt={item.imageAlt}
+                    widths={[320, 480, 720]}
+                    sizes="(min-width: 768px) 31vw, 92vw"
+                    loading="lazy"
+                    class="size-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                  />
+                </div>
+                <div class="flex grow flex-col p-5 sm:p-6">
+                  <h3 class="display-sm text-green transition-colors duration-200 group-hover:text-accent-strong">
+                    {item.title}
+                  </h3>
+                  <p class="body-sm mt-4 text-muted-foreground">{item.text}</p>
+                  <span class="mt-auto flex items-center gap-2 pt-6 text-sm font-medium">
+                    Lire l’article
+                    <span
+                      aria-hidden="true"
+                      class="transition-transform duration-200 group-hover:translate-x-0.5"
+                    >
+                      →
+                    </span>
+                  </span>
+                </div>
+              </a>
+            </article>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

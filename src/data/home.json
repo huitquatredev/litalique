@@ -1,0 +1,460 @@
+{
+  "seo": {
+    "title": "Graphiste Avignon : identité visuelle et web design responsable",
+    "description": "Besoin d'une communication qui a du sens ? L'italique crée votre identité visuelle, vos supports print et votre site web près d'Avignon. Parlons de votre projet.",
+    "ogImage": "/og.jpg",
+    "ogImageAlt": "Portrait de Marion Couissin, graphiste et web designer de L'italique - Studio graphique, à Avignon."
+  },
+  "nav": {
+    "logo": "wordmark-dark.svg",
+    "logoAlt": "L'italique",
+    "links": [
+      {
+        "label": "Accueil",
+        "href": "/"
+      },
+      {
+        "label": "Prestations",
+        "href": "#prestations"
+      },
+      {
+        "label": "Réalisations",
+        "href": "#realisations"
+      },
+      {
+        "label": "À propos",
+        "href": "#a-propos"
+      },
+      {
+        "label": "Articles",
+        "href": "https://www.litalique-studio-graphique.fr/articles-graphisme"
+      }
+    ],
+    "cta": {
+      "label": "Me contacter",
+      "href": "#contact"
+    }
+  },
+  "hero": {
+    "eyebrow": "L'italique - Studio graphique",
+    "title": "Le studio qui se penche sur votre communication visuelle près d'Avignon",
+    "lead": "Avec plus de 15 ans d’expérience, je crée une communication visuelle qui a du sens, pas seulement du style.",
+    "text": "Identité visuelle, supports print et web design : je conçois des solutions sur mesure, cohérentes, accessibles et éco-conçues, en questionnant chaque choix pour trouver le juste équilibre entre impact visuel, efficacité et sobriété.",
+    "image": "hero.webp",
+    "imageAlt": "Aperçu de quatre projets d'identité visuelle, supports de communication et web design réalisés par L'italique - Studio graphique.",
+    "facts": [
+      {
+        "label": "Territoire",
+        "value": "Avignon · Provence"
+      },
+      {
+        "label": "Expertise",
+        "value": "Identité · Print · Web"
+      },
+      {
+        "label": "Expérience",
+        "value": "+ de 15 ans"
+      }
+    ],
+    "badges": [
+      {
+        "image": "labels/google.webp",
+        "alt": "Avis Google : 5,0 sur 5",
+        "href": "https://maps.app.goo.gl/Sekw3Xzdb5pujcmh6"
+      },
+      {
+        "image": "labels/greenr.png",
+        "alt": "Label Green R - id 3846",
+        "href": "https://www.greenr-label.com/3846-marion-couissin/labellisation"
+      },
+      {
+        "image": "labels/ecotransition.png",
+        "alt": "Provence Écotransition",
+        "href": "https://www.provence-ecotransition.fr/"
+      },
+      {
+        "image": "labels/entreprises.png",
+        "alt": "Membre Les entreprises s'engagent",
+        "href": "https://lesentreprises-sengagent.gouv.fr/clubs/84"
+      }
+    ],
+    "primaryCta": {
+      "label": "Découvrir mon approche",
+      "href": "#approche"
+    },
+    "secondaryCta": {
+      "label": "Me parler de votre projet",
+      "href": "#contact"
+    }
+  },
+  "services": {
+    "title": "Mes prestations_",
+    "intro": "Ma mission en tant que graphiste : trouver l'équilibre entre esthétique, efficacité et impact.",
+    "items": [
+      {
+        "image": "services/identite.webp",
+        "imageAlt": "Plaquette de présentation de l'entreprise Enertim, gestion de projet d'installation en énergies renouvelables.",
+        "title": "Créer votre identité visuelle",
+        "text": "Imaginer et déployer un univers visuel reconnaissable et différentiant, qui traduit votre personnalité et vos valeurs pour garantir une communication cohérente.",
+        "tags": [
+          "Logo",
+          "Charte graphique",
+          "Élément graphique",
+          "Illustration",
+          "Template"
+        ]
+      },
+      {
+        "image": "services/communication.webp",
+        "imageAlt": "Déclinaisons d'une identité visuelle sur des supports imprimés et numériques.",
+        "title": "Faire vivre votre communication",
+        "text": "Décliner votre identité sur les supports dont vous avez réellement besoin pour présenter votre entreprise et vous accompagner pour les réaliser.",
+        "tags": [
+          "Cartes de visite",
+          "Flyer",
+          "Dépliant",
+          "Plaquette",
+          "Visuel réseaux sociaux",
+          "Signalétique",
+          "Marquage véhicule",
+          "Objet Pub"
+        ]
+      },
+      {
+        "image": "services/produits.webp",
+        "imageAlt": "Exemple d'étiquette créée pour GD Sens, produits cosmétiques naturels.",
+        "title": "Mettre en valeur vos produits",
+        "text": "Créer des étiquettes et des packagings pour mettre en valeur vos produits, je vous conseille sur le choix de vos supports et vous propose des solutions pour les produire.",
+        "tags": [
+          "Étiquette",
+          "Sac",
+          "Boîte",
+          "Étui",
+          "Catalogue"
+        ]
+      },
+      {
+        "image": "services/web.webp",
+        "imageAlt": "Site internet créé avec sitew.com pour Béatrice Granier, thérapie en libération émotionnelle au Pontet.",
+        "title": "Penser votre présence en ligne",
+        "text": "Concevoir des interfaces claires, cohérentes et pensées pour leurs utilisateurs. Je développe vos projets de site internet avec sitew.com, un outil 100% français qui regroupe nom de domaine, hébergement et maintenance à prix abordable.",
+        "tags": [
+          "Site vitrine",
+          "Boutique en ligne",
+          "Newsletter",
+          "Portfolio",
+          "Blog"
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Me parler de votre projet",
+      "href": "#contact"
+    }
+  },
+  "approach": {
+    "title": "Mon approche_",
+    "intro": "Se pencher sur un projet, c’est prendre le temps de l’observer avant de créer. Comprendre votre activité, vos objectifs, votre public et vos contraintes.",
+    "steps": [
+      {
+        "number": "01_",
+        "title": "Comprendre",
+        "text": "Avant de créer, je prends le temps de comprendre votre activité, vos objectifs, votre public et ce qui vous différencie."
+      },
+      {
+        "number": "02_",
+        "title": "Donner du sens",
+        "text": "Chaque choix graphique doit avoir une raison d’être : couleurs, typographies, images, formats, contenus… Rien n’est là simplement pour faire joli."
+      },
+      {
+        "number": "03_",
+        "title": "Rendre accessible",
+        "text": "Une communication efficace doit pouvoir être comprise, lue et utilisée par le plus grand nombre. Lisibilité, hiérarchie de l’information, contrastes et simplicité font partie intégrante de ma réflexion."
+      },
+      {
+        "number": "04_",
+        "title": "Faire mieux, pas plus",
+        "text": "Je privilégie une approche sobre et responsable, en questionnant les quantités, les formats, les matières et les usages, aussi bien dans le print que dans le numérique."
+      }
+    ]
+  },
+  "work": {
+    "title": "Mes réalisations_",
+    "intro": "Découvrez un échantillon des projets déjà réalisés : mise en page, étiquette, identité visuelle, support print, web design...",
+    "images": [
+      {
+        "image": "work/produits.webp",
+        "alt": "Packaging et étiquettes pour des produits alimentaires."
+      },
+      {
+        "image": "work/cartes.webp",
+        "alt": "Cartes postales et documents imprimés pour Place des Terroirs."
+      },
+      {
+        "image": "work/app-01.webp",
+        "alt": "Application mobile pour une entreprise de services à domicile."
+      },
+      {
+        "image": "work/app-02.webp",
+        "alt": "Application mobile de découverte touristique en Provence."
+      },
+      {
+        "image": "work/bouteille.webp",
+        "alt": "Étiquette et packaging pour une boisson artisanale."
+      },
+      {
+        "image": "work/site.webp",
+        "alt": "Site internet vitrine pour une thérapeute, sur ordinateur et mobile."
+      },
+      {
+        "image": "work/boite.webp",
+        "alt": "Boîte et packaging pour la marque Place des Terroirs."
+      },
+      {
+        "image": "work/papeterie.webp",
+        "alt": "Papeterie et identité visuelle pour Enertim."
+      }
+    ],
+    "cta": {
+      "label": "Voir plus de projet",
+      "href": "https://www.instagram.com/marioncouissin/",
+      "external": true
+    }
+  },
+  "testimonials": {
+    "title": "Témoignages_",
+    "intro": "Ils parlent de notre collaboration.",
+    "items": [
+      {
+        "quote": "« Je suis très fière de tous les supports réalisés par Marion Couissin : logo, plaquette, catalogue... Excellente et toujours très professionnelle. Merci et je lui souhaite plein de succès. »",
+        "name": "Carina Vion",
+        "role": "Boutique de mobilier extérieur - Caribbean Patio"
+      },
+      {
+        "quote": "« J'ai fait appel à Marion pour la création des étiquettes de mes cosmétiques, un projet avec un cahier des charges exigeant — et elle a relevé le défi avec brio. »",
+        "name": "Géraldine Gauthier",
+        "role": "Créatrice de cosmétiques naturels - GD Sens"
+      },
+      {
+        "quote": "« Nous avons eu le plaisir de collaborer avec Marion et nous avons été ravis de sa créativité et son professionnalisme. Nous recommandons vivement ses services ! »",
+        "name": "Gladys et Caroline",
+        "role": "Agence digitale - La Com' by YouCap"
+      },
+      {
+        "quote": "« J'ai collaboré avec Marion sur de nombreux projets concernant les sujets suivants : UX design et création de visuels pour différents supports et canaux (print et web). Marion est très réactive, créative et professionnelle. Elle propose des livrables de qualité et elle est de bons conseils sur ses compétences. »",
+        "name": "Sarah Nguyen",
+        "role": "Cheffe de projet marketing et digital - Com'Pétillante"
+      }
+    ],
+    "cta": {
+      "label": "Découvrir + de retour client",
+      "href": "https://maps.app.goo.gl/dcgp3q4aK3KMVP9D8",
+      "external": true
+    }
+  },
+  "about": {
+    "title": "À propos_",
+    "image": "portrait.webp",
+    "imageAlt": "Photo de Marion Couissin à la Gare Numérique de Carpentras, par christophe_abbes_photographie.",
+    "logo": "logo-dark.svg",
+    "logoAlt": "Logo de L'italique - Studio graphique entouré d'un losange.",
+    "blocks": [
+      {
+        "title": "Derrière L’italique - Studio graphique",
+        "paragraphs": [
+          "Je suis Marion Couissin, graphiste et web designer depuis + de 15 ans.",
+          "Ma mission ? Donner vie à votre identité visuelle et créer des supports de communication avec une approche sur-mesure, collaborative et responsable :"
+        ],
+        "list": [
+          "Adaptée à vos enjeux, votre budget et vos contraintes techniques.",
+          "Éco-conçue pour réduire l’empreinte écologique de vos projets.",
+          "Exigeante et créative, pour des résultats qui vous ressemblent."
+        ]
+      },
+      {
+        "title": "Un nom de studio qui a du sens",
+        "paragraphs": [
+          "L’italique n’est pas qu’un style de caractère.",
+          "À la fin du XVe siècle, Alde Manuce, imprimeur vénitien, cherche à réduire la taille des livres afin de les rendre plus pratiques et accessibles. Francesco Griffo dessine alors un caractère plus compact : l’italique. Faire plus petit. Optimiser l’espace. Faciliter l’accès.",
+          "Des préoccupations qui résonnent étonnamment avec ma manière d’envisager la communication aujourd’hui. Créer moins, mais mieux. Faire simple sans être simpliste. Concevoir avec intention.",
+          "Voilà pourquoi L’italique."
+        ],
+        "list": []
+      }
+    ],
+    "credit": {
+      "label": "© christophe_abbes_photographie",
+      "href": "https://www.instagram.com/christophe_abbes_photographie/",
+      "external": true
+    }
+  },
+  "articles": {
+    "title": "Mes derniers articles_",
+    "intro": "Graphisme, identité visuelle et web design : des repères pour nourrir votre communication.",
+    "items": [
+      {
+        "image": "articles/supports.webp",
+        "imageAlt": "Plaquette de présentation imprimée, posée sur un fond clair.",
+        "title": "Supports de communication sur mesure : le guide pour viser juste",
+        "text": "Un support de communication efficace ne s’adresse pas à tout le monde. Il s’adresse aux bonnes personnes, avec le bon message, au bon moment.",
+        "href": "https://www.litalique-studio-graphique.fr/articles-graphisme"
+      },
+      {
+        "image": "articles/catalogue.webp",
+        "imageAlt": "Catalogue produits ouvert, présentant des créations imprimées.",
+        "title": "Création de catalogue produits : un outil pour convaincre vos clients",
+        "text": "Un catalogue, c’est un outil de communication et de vente incontournable. Il regroupe tout au même endroit : de belles photos de vos produits, votre proposition de valeur et votre positionnement.",
+        "href": "https://www.litalique-studio-graphique.fr/articles-graphisme"
+      },
+      {
+        "image": "articles/ux.webp",
+        "imageAlt": "Présentation d'un projet d'UX design sur un écran, dans un espace de travail.",
+        "title": "UX design : repenser les outils numériques autrement",
+        "text": "L’UX Design ou design d’expérience utilisateur est bien plus qu’une tendance : c’est une démarche stratégique, méthodique et centrée sur l’Humain.",
+        "href": "https://www.litalique-studio-graphique.fr/articles-graphisme"
+      }
+    ],
+    "cta": {
+      "label": "Voir tous les articles",
+      "href": "https://www.litalique-studio-graphique.fr/articles-graphisme",
+      "external": true
+    }
+  },
+  "faq": {
+    "title": "Vos questions_",
+    "intro": "Vous avez un projet de création d’identité visuelle, de supports de communication ou de site internet ? Vous vous interrogez sur les étapes, les tarifs ou les solutions les plus adaptées à votre entreprise ? Retrouvez ici les réponses aux questions que l’on me pose le plus souvent.",
+    "items": [
+      {
+        "question": "Pourquoi faire appel à une graphiste professionnelle pour sa communication ?",
+        "answerHtml": "<p>Votre communication visuelle est bien plus qu’une question d’esthétique. Elle contribue à transmettre votre identité, vos valeurs et votre savoir-faire, tout en renforçant votre visibilité et votre crédibilité.</p><p>Faire appel à une graphiste professionnelle permet de bénéficier d’un regard extérieur, de compétences en design et d’une réflexion globale sur la cohérence de votre image. Chaque support est pensé en fonction de votre activité, de vos objectifs et de votre cible.</p><p>Avec plus de 15 ans d’expérience, je vous accompagne dans la conception de solutions de communication sur mesure : identité visuelle, supports imprimés, contenus digitaux, web design et site internet.</p>"
+      },
+      {
+        "question": "Que comprend la création d’une identité visuelle ?",
+        "answerHtml": "<p>La création d’une identité visuelle commence par une réflexion sur votre entreprise, votre positionnement, vos valeurs, vos objectifs et les publics auxquels vous vous adressez.</p><p>Selon vos besoins, elle peut comprendre la création du logo, la définition d’une palette de couleurs, le choix des typographies, la création d’un univers graphique ainsi que la réalisation d’une charte graphique.</p><p>L’objectif est de vous fournir une identité visuelle cohérente, facilement déclinable et adaptée aussi bien à vos supports imprimés qu’à votre communication numérique.</p>"
+      },
+      {
+        "question": "Quels supports de communication peut-on créer pour une entreprise ?",
+        "answerHtml": "<p>Chaque entreprise n’a pas besoin des mêmes supports de communication. L’enjeu est donc de sélectionner les outils réellement utiles à votre activité et à vos objectifs.</p><p>Je conçois notamment des cartes de visite, flyers, dépliants, brochures, affiches, plaquettes commerciales, catalogues, documents professionnels, signatures mail, supports pour les réseaux sociaux et autres supports de communication imprimés ou numériques.</p><p>Je vous conseille également sur les formats, les quantités et les choix de conception afin d’éviter de produire des supports inutiles ou surdimensionnés.</p>"
+      },
+      {
+        "question": "Comment concevoir une communication plus responsable ?",
+        "answerHtml": "<p>Une communication responsable commence avant la création graphique. Il s’agit d’abord de se demander quel est le besoin réel, quel support est pertinent et comment utiliser les ressources de manière plus raisonnée.</p><ul><li><strong>Pour les supports imprimés</strong>, cela peut passer par le choix du format, du papier, du nombre d’exemplaires, des encres ou encore par la limitation des éléments graphiques superflus.</li><li><strong>Pour le numérique</strong>, je prends notamment en compte la sobriété des contenus, l’optimisation du parcours utilisateur et la réduction du poids des éléments graphiques.</li></ul><p>Mon approche consiste à rechercher un équilibre entre efficacité, esthétique, accessibilité et impact environnemental.</p>"
+      },
+      {
+        "question": "Pourquoi choisir une communication éco-conçue ?",
+        "answerHtml": "<p>L’éco-conception permet de repenser la communication en amont afin de limiter les ressources mobilisées tout en conservant son efficacité.</p><p>Il ne s’agit pas de supprimer la créativité ou de rendre une communication moins attractive, mais de faire des choix plus pertinents : produire la juste quantité, privilégier des formats adaptés, éviter les éléments inutiles, optimiser les contenus numériques et favoriser des solutions durables.</p><p>Cette démarche permet également de créer une communication plus simple, plus lisible et souvent plus accessible à vos publics.</p>"
+      }
+    ],
+    "cta": {
+      "label": "Voir plus de questions",
+      "href": "https://www.litalique-studio-graphique.fr/contact-graphiste",
+      "external": true
+    }
+  },
+  "cta": {
+    "title": "Vous avez un projet ?",
+    "text": "Penchons-nous dessus. Vous avez une identité à construire, un support à créer ou un site à repenser ? Parlons de votre projet et imaginons ensemble une communication qui a du sens.",
+    "button": {
+      "label": "Discutons de votre projet",
+      "href": "mailto:marion@litalique-studio-graphique.fr"
+    }
+  },
+  "footer": {
+    "logo": "logo-white.svg",
+    "logoAlt": "Logo L'italique - Studio graphique de couleur blanche.",
+    "siteTitle": "Plan du site",
+    "links": [
+      {
+        "label": "Accueil",
+        "href": "/"
+      },
+      {
+        "label": "Prestations",
+        "href": "#prestations"
+      },
+      {
+        "label": "Réalisations",
+        "href": "#realisations"
+      },
+      {
+        "label": "À propos",
+        "href": "#a-propos"
+      },
+      {
+        "label": "Articles",
+        "href": "https://www.litalique-studio-graphique.fr/articles-graphisme"
+      },
+      {
+        "label": "Contact",
+        "href": "https://www.litalique-studio-graphique.fr/contact-graphiste"
+      }
+    ],
+    "contactTitle": "Me contacter",
+    "contact": [
+      {
+        "label": "53 Rue de la Gare, 84250 Le Thor",
+        "href": "https://maps.app.goo.gl/Sekw3Xzdb5pujcmh6",
+        "prefix": ">",
+        "external": true
+      },
+      {
+        "label": "06 61 17 53 86",
+        "href": "tel:0661175386",
+        "prefix": ">"
+      },
+      {
+        "label": "marion@litalique-studio-graphique.fr",
+        "href": "mailto:marion@litalique-studio-graphique.fr",
+        "prefix": ">"
+      }
+    ],
+    "aboutTitle": "On se penche sur votre communication ?",
+    "aboutText": "Des identités visuelles et supports de communication sur-mesure, créatifs et responsables pour les entreprises engagées, les entrepreneurs, les artisans, les producteurs, les associations et les collectivités près d'Avignon en Provence et ailleurs.",
+    "socialTitle": "Me suivre sur les réseaux",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/marioncouissin/",
+        "icon": "linkedin"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/marioncouissin/",
+        "icon": "instagram"
+      },
+      {
+        "label": "Facebook",
+        "href": "https://www.facebook.com/litaliquestudiographique",
+        "icon": "facebook"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Politique de confidentialité",
+        "href": "https://www.litalique-studio-graphique.fr/politique-de-confidentialite"
+      },
+      {
+        "label": "Mentions légales",
+        "href": "https://www.litalique-studio-graphique.fr/politique-de-confidentialite-copy-467779"
+      }
+    ],
+    "badges": [
+      {
+        "image": "labels/ecotransition.png",
+        "alt": "Provence Écotransition",
+        "href": "https://www.provence-ecotransition.fr/"
+      },
+      {
+        "image": "labels/greenr.png",
+        "alt": "Label Green R - id 3846",
+        "href": "https://www.greenr-label.com/3846-marion-couissin/labellisation"
+      },
+      {
+        "image": "labels/entreprises.png",
+        "alt": "Membre Les entreprises s'engagent",
+        "href": "https://lesentreprises-sengagent.gouv.fr/clubs/84"
+      }
+    ],
+    "copyright": "© L'italique - Studio graphique"
+  }
+}

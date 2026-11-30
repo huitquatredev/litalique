@@ -1,0 +1,46 @@
+---
+import CtaLink from "@/components/fundations/elements/CtaLink.astro";
+import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import SmartImage from "@/components/fundations/elements/SmartImage.astro";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  work: HomeContent["work"];
+}
+
+const { work } = Astro.props;
+---
+
+<section id="realisations" aria-labelledby="work-title" class="bg-green py-20 text-background sm:py-28 lg:py-36">
+  <div class="shell">
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-5">
+        <SectionHeading id="work-title" title={work.title} class="display-lg" />
+      </div>
+      <p class="body-lg max-w-2xl text-background/90 lg:col-span-6 lg:col-start-7">
+        {work.intro}
+      </p>
+    </div>
+
+    <ul class="mt-12 columns-2 gap-3 sm:gap-4 md:columns-4 lg:mt-16">
+      {
+        work.images.map((item) => (
+          <li class="mb-3 break-inside-avoid overflow-hidden rounded-xl bg-background sm:mb-4">
+            <SmartImage
+              src={item.image}
+              alt={item.alt}
+              widths={[320, 542, 667, 960]}
+              sizes="(min-width: 768px) 24vw, 48vw"
+              loading="lazy"
+              class="h-auto w-full transition-transform duration-500 ease-out hover:scale-[1.02]"
+            />
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-10 flex justify-end">
+      <CtaLink link={work.cta} variant="light" />
+    </div>
+  </div>
+</section>

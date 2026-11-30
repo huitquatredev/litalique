@@ -1,0 +1,36 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { getHomeContent } from "@/lib/content";
+
+export const prerender = import.meta.env.IS_PREVIEW !== "TRUE";
+
+const content = await getHomeContent();
+const page = {
+  ...content,
+  seo: {
+    ...content.seo,
+    title: "Page introuvable | L'italique - Studio graphique",
+    description: "La page que vous cherchez n'existe pas ou a été déplacée.",
+  },
+};
+---
+
+<BaseLayout content={page} noindex>
+  <section class="shell flex min-h-[60svh] flex-col justify-center py-24">
+    <p class="eyebrow text-muted-foreground">Erreur 404</p>
+    <h1 class="display-xl mt-6 max-w-3xl">Cette page n’existe pas.</h1>
+    <p class="body-lg mt-6 max-w-xl text-muted-foreground">
+      Le lien est peut-être ancien, ou la page a été déplacée. Revenez à l’accueil pour
+      découvrir le studio et ses réalisations.
+    </p>
+    <div class="mt-8">
+      <a
+        href="/"
+        class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background"
+      >
+        Retour à l’accueil
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

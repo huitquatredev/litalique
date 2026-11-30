@@ -1,0 +1,44 @@
+---
+import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  approach: HomeContent["approach"];
+}
+
+const { approach } = Astro.props;
+---
+
+<section id="approche" aria-labelledby="approach-title" class="py-20 sm:py-28 lg:py-36">
+  <div class="shell">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <SectionHeading id="approach-title" title={approach.title} class="display-lg" />
+      </div>
+      <p class="display-sm max-w-3xl text-balance lg:col-span-7 lg:col-start-6 lg:text-[clamp(1.3rem,2vw,1.9rem)] lg:leading-[1.3]">
+        {approach.intro}
+      </p>
+    </div>
+
+    <ol class="mt-14 grid gap-x-10 gap-y-0 border-t border-border pt-0 sm:grid-cols-2 lg:mt-20">
+      {
+        approach.steps.map((step) => {
+          const hasUnderscore = step.number.endsWith("_");
+          const number = hasUnderscore ? step.number.slice(0, -1) : step.number;
+          return (
+            <li class="border-b border-border py-7 sm:py-9">
+              <div class="flex items-baseline gap-4">
+                <span class="body-sm tabular-nums text-accent-strong">
+                  {number}
+                  {hasUnderscore && <span aria-hidden="true">_</span>}
+                </span>
+                <h3 class="display-md">{step.title}</h3>
+              </div>
+              <p class="body mt-4 max-w-lg text-muted-foreground">{step.text}</p>
+            </li>
+          );
+        })
+      }
+    </ol>
+  </div>
+</section>

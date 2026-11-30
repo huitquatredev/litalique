@@ -1,0 +1,56 @@
+---
+import { isExternal } from "@/lib/content";
+import type { Link } from "@/lib/types";
+
+interface Props {
+  link: Link;
+  variant?: "primary" | "outline" | "light" | "dark";
+  size?: "sm" | "md";
+  class?: string;
+  arrow?: boolean;
+}
+
+const { link, variant = "primary", size = "md", class: className = "", arrow = true } = Astro.props;
+
+const variants = {
+  primary:
+    "bg-accent text-foreground hover:bg-foreground hover:text-background",
+  outline:
+    "border border-foreground/35 text-foreground hover:border-foreground hover:bg-foreground hover:text-background",
+  light:
+    "bg-background text-foreground hover:bg-accent hover:text-foreground",
+  dark:
+    "bg-foreground text-background hover:bg-accent hover:text-foreground",
+};
+
+const sizes = {
+  sm: "px-4 py-2 text-[0.8125rem]",
+  md: "px-5 py-3 text-sm sm:px-6",
+};
+
+const external = link.external ?? isExternal(link.href);
+---
+
+<a
+  href={link.href}
+  class:list={[
+    "group inline-flex items-center justify-center gap-2 rounded-full font-medium transition-colors duration-200",
+    variants[variant],
+    sizes[size],
+    className,
+  ]}
+  target={external && link.href.startsWith("http") ? "_blank" : undefined}
+  rel={external && link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+>
+  <span>{link.label}</span>
+  {
+    arrow && (
+      <span
+        aria-hidden="true"
+        class="translate-y-px transition-transform duration-200 group-hover:translate-x-0.5"
+      >
+        →
+      </span>
+    )
+  }
+</a>

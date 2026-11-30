@@ -1,0 +1,226 @@
+@import "tailwindcss";
+@import "./colors.css";
+@import "./fonts.css";
+
+@theme {
+  --text-mega: clamp(3.25rem, 8.6vw, 8.75rem);
+  --text-mega--line-height: 0.88;
+  --text-mega--letter-spacing: -0.045em;
+  --text-wordmark: clamp(4rem, 17vw, 17rem);
+  --text-wordmark--line-height: 0.78;
+  --tracking-mega: -0.045em;
+  --tracking-tight: -0.025em;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-synthesis-weight: auto;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    @apply bg-accent text-foreground;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 4px;
+  }
+
+  :where(section, footer) :focus-visible {
+    outline-color: currentColor;
+  }
+
+  img,
+  svg {
+    display: block;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+
+  @media (width >= 40rem) {
+    .shell {
+      padding-inline: 2rem;
+    }
+  }
+
+  @media (width >= 80rem) {
+    .shell {
+      padding-inline: 3rem;
+    }
+  }
+
+  .eyebrow {
+    font-size: 0.6875rem;
+    line-height: 1.4;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .display-mega {
+    font-size: var(--text-mega);
+    line-height: var(--text-mega--line-height);
+    letter-spacing: var(--text-mega--letter-spacing);
+  }
+
+  .display-xl {
+    font-size: clamp(2.6rem, 5.4vw, 5.2rem);
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+  }
+
+  .display-lg {
+    font-size: clamp(2rem, 3.9vw, 3.8rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+
+  .display-md {
+    font-size: clamp(1.55rem, 2.4vw, 2.4rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  .display-sm {
+    font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+
+  .body-lg {
+    font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+    line-height: 1.55;
+  }
+
+  .body {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .body-sm {
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+
+  .body-xs {
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+
+  .rule {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .rule-light {
+    border-top: 1px solid color-mix(in oklab, white 28%, transparent);
+  }
+
+  .link-underline {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.24em;
+    transition: text-decoration-thickness 180ms ease, opacity 180ms ease;
+  }
+
+  .link-underline:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .prose-faq {
+    color: var(--color-muted-foreground);
+  }
+
+  .prose-faq > * + * {
+    margin-top: 0.85rem;
+  }
+
+  .prose-faq ul {
+    list-style: disc;
+    padding-left: 1.15rem;
+  }
+
+  .prose-faq li + li {
+    margin-top: 0.4rem;
+  }
+
+  .prose-faq strong {
+    color: var(--color-foreground);
+    font-weight: 700;
+  }
+
+  .prose-faq a {
+    color: var(--color-accent-strong);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+/* Scroll-driven reveal. Browsers without support simply show the content;
+   no JavaScript, no layout shift. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    [data-reveal] {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry 4% cover 26%;
+    }
+  }
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* The little underscore in the section titles is part of the identity. */
+.title-underscore {
+  color: var(--color-accent);
+}

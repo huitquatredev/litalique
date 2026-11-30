@@ -1,0 +1,16 @@
+---
+interface Props {
+  title: string;
+  as?: "h2" | "h3";
+  id?: string;
+  class?: string;
+}
+
+const { title, as: Tag = "h2", id, class: className = "" } = Astro.props;
+const hasUnderscore = title.endsWith("_");
+const label = hasUnderscore ? title.slice(0, -1) : title;
+---
+
+<Tag id={id} class:list={[className || "display-md"]}>
+  {label}{hasUnderscore && <span class="title-underscore" aria-hidden="true">_</span>}
+</Tag>

@@ -1,0 +1,42 @@
+---
+import CtaLink from "@/components/fundations/elements/CtaLink.astro";
+import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import type { HomeContent } from "@/lib/types";
+
+interface Props {
+  faq: HomeContent["faq"];
+}
+
+const { faq } = Astro.props;
+---
+
+<section id="faq" aria-labelledby="faq-title" class="bg-muted/55 py-20 sm:py-28 lg:py-36">
+  <div class="shell">
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-4">
+        <SectionHeading id="faq-title" title={faq.title} class="display-lg" />
+      </div>
+      <p class="body-lg max-w-3xl text-muted-foreground lg:col-span-7 lg:col-start-6">
+        {faq.intro}
+      </p>
+    </div>
+
+    <dl class="mt-12 border-t border-border lg:mt-16">
+      {
+        faq.items.map((item) => (
+          <div class="grid gap-4 border-b border-border py-7 sm:py-9 lg:grid-cols-12 lg:gap-8">
+            <dt class="display-sm max-w-xl lg:col-span-5">{item.question}</dt>
+            <dd
+              class="prose-faq body-sm max-w-2xl lg:col-span-6 lg:col-start-7"
+              set:html={item.answerHtml}
+            />
+          </div>
+        ))
+      }
+    </dl>
+
+    <div class="mt-10 flex justify-start">
+      <CtaLink link={faq.cta} variant="outline" size="sm" />
+    </div>
+  </div>
+</section>
