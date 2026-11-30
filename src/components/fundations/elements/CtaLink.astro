@@ -1,5 +1,6 @@
 ---
 import { isExternal } from "@/lib/content";
+import { editable } from "@/lib/storyblok";
 import type { Link } from "@/lib/types";
 
 interface Props {
@@ -32,6 +33,7 @@ const external = link.external ?? isExternal(link.href);
 ---
 
 <a
+  {...editable(link)}
   href={link.href}
   class:list={[
     "group inline-flex items-center justify-center gap-2 rounded-full font-medium transition-colors duration-200",

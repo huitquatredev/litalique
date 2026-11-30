@@ -1,3 +1,5 @@
+import type { APIContext } from "astro";
+import { getPayload } from "@storyblok/astro";
 import StoryblokClient from "storyblok-js-client";
 import fallback from "@/data/home.json";
 import storyblokAssets from "@/data/storyblok-assets.json";
@@ -130,7 +132,22 @@ function merge(base: unknown, override: unknown): unknown {
   return override ?? base;
 }
 
-export async function getHomeContent(): Promise<HomeContent> {
+export async function getHomeContent(locals?: APIContext["locals"]): Promise<HomeContent> {
+  // When the Visual Editor sends an unsaved story, render that payload first.
+  if (isPreview && locals) {
+    try {
+      const payload = await getPayload({ locals });
+      if (payload.story?.content) {
+        const storyContent = flattenStory(
+          flattenAssets(payload.story.content) as Record<string, unknown>,
+        );
+        return merge(structuredClone(fallback), storyContent) as HomeContent;
+      }
+    } catch {
+      // No live-preview payload: use the draft story from the API below.
+    }
+  }
+
   if (!client) return fallback as HomeContent;
 
   if (!isPreview && cached && Date.now() - cached.at < TTL) return cached.content;

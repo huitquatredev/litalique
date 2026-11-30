@@ -1,5 +1,6 @@
 ---
 import CtaLink from "@/components/fundations/elements/CtaLink.astro";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -9,7 +10,7 @@ interface Props {
 const { cta } = Astro.props;
 ---
 
-<section id="contact" aria-labelledby="contact-title" class="bg-accent py-20 text-foreground sm:py-28 lg:py-32">
+<section {...editable(cta)} id="contact" aria-labelledby="contact-title" class="bg-accent py-20 text-foreground sm:py-28 lg:py-32">
   <div class="shell grid gap-10 lg:grid-cols-12 lg:items-end">
     <h2 id="contact-title" class="display-xl max-w-[11ch] lg:col-span-5">{cta.title}</h2>
     <div class="lg:col-span-6 lg:col-start-7">

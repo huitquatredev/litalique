@@ -64,8 +64,12 @@ local continue d'utiliser les fichiers de `src/images`.
 ## Structure
 
 - `src/pages/index.astro` : la page d'accueil et le choix SSG/SSR.
+- `src/pages/home.astro` : même page sur `/home`, URL utilisée par l'éditeur
+  Storyblok (canonical `/`, `noindex`, hors sitemap).
+- `src/middleware.ts` : stockage du payload live preview Storyblok.
 - `src/components/home/` : les sections (hero, prestations, approche,
-  réalisations, témoignages, à propos, articles, FAQ, contact).
+  réalisations, témoignages, à propos, articles, FAQ, contact). Chaque bloc
+  porte les attributs `storyblokEditable` en mode preview.
 - `src/components/global/` : navigation et pied de page.
 - `src/components/fundations/` : boutons, titres de section, head SEO.
 - `src/lib/content.ts` : lecture de Storyblok, repli local, normalisation des

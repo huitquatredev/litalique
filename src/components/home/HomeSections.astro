@@ -8,6 +8,7 @@ import About from "@/components/home/About.astro";
 import Articles from "@/components/home/Articles.astro";
 import Faq from "@/components/home/Faq.astro";
 import Cta from "@/components/home/Cta.astro";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -17,12 +18,14 @@ interface Props {
 const { content } = Astro.props;
 ---
 
-<Hero hero={content.hero} />
-<Services services={content.services} />
-<Approach approach={content.approach} />
-<Work work={content.work} />
-<Testimonials testimonials={content.testimonials} />
-<About about={content.about} />
-<Articles articles={content.articles} />
-<Faq faq={content.faq} />
-<Cta cta={content.cta} />
+<div {...editable(content)}>
+  <Hero hero={content.hero} />
+  <Services services={content.services} />
+  <Approach approach={content.approach} />
+  <Work work={content.work} />
+  <Testimonials testimonials={content.testimonials} />
+  <About about={content.about} />
+  <Articles articles={content.articles} />
+  <Faq faq={content.faq} />
+  <Cta cta={content.cta} />
+</div>

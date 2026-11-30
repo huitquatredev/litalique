@@ -13,7 +13,7 @@ if (import.meta.env.IS_PREVIEW !== "TRUE") {
   Astro.response.headers.set("Cache-Control", "no-store");
 }
 
-const content = await getHomeContent();
+const content = await getHomeContent(Astro.locals);
 ---
 
 <BaseLayout content={content} noindex canonicalPath="/">

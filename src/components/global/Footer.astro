@@ -1,6 +1,7 @@
 ---
 import SmartImage from "@/components/fundations/elements/SmartImage.astro";
 import { isExternal } from "@/lib/content";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent, SocialLink } from "@/lib/types";
 
 interface Props {
@@ -19,7 +20,7 @@ const icons: Record<SocialLink["icon"], string> = {
 };
 ---
 
-<footer id="footer" class="overflow-hidden bg-ink text-background">
+<footer {...editable(footer)} id="footer" class="overflow-hidden bg-ink text-background">
   <div class="shell pt-16 pb-10 sm:pt-24">
     <div class="grid gap-x-8 gap-y-14 lg:grid-cols-12">
       <div class="flex flex-col items-start gap-6 lg:col-span-4">
@@ -37,7 +38,7 @@ const icons: Record<SocialLink["icon"], string> = {
         <ul class="mt-2 flex flex-wrap items-center gap-2">
           {
             footer.badges.map((badge) => (
-              <li>
+              <li {...editable(badge)}>
                 <a
                   href={badge.href}
                   target="_blank"
@@ -64,7 +65,7 @@ const icons: Record<SocialLink["icon"], string> = {
         <address class="mt-5 flex flex-col gap-2 not-italic">
           {
             footer.contact.map((line) => (
-              <p class="body-sm flex gap-2 text-background/75">
+              <p {...editable(line)} class="body-sm flex gap-2 text-background/75">
                 <span aria-hidden="true" class="text-accent">
                   {line.prefix}
                 </span>
@@ -89,7 +90,7 @@ const icons: Record<SocialLink["icon"], string> = {
         <ul class="mt-4 flex items-center gap-3">
           {
             footer.socials.map((social) => (
-              <li>
+              <li {...editable(social)}>
                 <a
                   href={social.href}
                   target="_blank"
@@ -112,7 +113,7 @@ const icons: Record<SocialLink["icon"], string> = {
         <ul class="mt-5 flex flex-col gap-2">
           {
             footer.links.map((link) => (
-              <li>
+              <li {...editable(link)}>
                 <a
                   href={link.href}
                   class="body-sm text-background/75 transition-colors duration-200 hover:text-background"
@@ -154,7 +155,7 @@ const icons: Record<SocialLink["icon"], string> = {
     <ul class="flex flex-wrap gap-x-6 gap-y-2">
       {
         footer.legal.map((link) => (
-          <li>
+          <li {...editable(link)}>
             <a
               href={link.href}
               target="_blank"

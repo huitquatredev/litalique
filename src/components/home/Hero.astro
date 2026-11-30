@@ -1,6 +1,7 @@
 ---
 import CtaLink from "@/components/fundations/elements/CtaLink.astro";
 import SmartImage from "@/components/fundations/elements/SmartImage.astro";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -10,7 +11,7 @@ interface Props {
 const { hero } = Astro.props;
 ---
 
-<section aria-labelledby="hero-title" class="relative">
+<section {...editable(hero)} aria-labelledby="hero-title" class="relative">
   <div class="shell pt-8 pb-16 sm:pt-12 lg:pb-28">
     <div class="flex flex-wrap items-center justify-between gap-4">
       <p class="eyebrow text-muted-foreground">{hero.eyebrow}</p>
@@ -43,7 +44,7 @@ const { hero } = Astro.props;
         <dl class="mt-8 grid grid-cols-3 gap-4 border-t border-border pt-5">
           {
             hero.facts.map((fact) => (
-              <div>
+              <div {...editable(fact)}>
                 <dt class="eyebrow text-muted-foreground">{fact.label}</dt>
                 <dd class="body-xs mt-2 font-medium sm:text-sm">{fact.value}</dd>
               </div>
@@ -59,7 +60,7 @@ const { hero } = Astro.props;
         <ul class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-4 pt-10" aria-label="Labels et avis">
           {
             hero.badges.map((badge) => (
-              <li>
+              <li {...editable(badge)}>
                 <a
                   href={badge.href}
                   target="_blank"

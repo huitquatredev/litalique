@@ -1,5 +1,6 @@
 ---
 import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -9,7 +10,7 @@ interface Props {
 const { approach } = Astro.props;
 ---
 
-<section id="approche" aria-labelledby="approach-title" class="py-20 sm:py-28 lg:py-36">
+<section {...editable(approach)} id="approche" aria-labelledby="approach-title" class="py-20 sm:py-28 lg:py-36">
   <div class="shell">
     <div class="grid gap-8 lg:grid-cols-12">
       <div class="lg:col-span-4">
@@ -26,7 +27,7 @@ const { approach } = Astro.props;
           const hasUnderscore = step.number.endsWith("_");
           const number = hasUnderscore ? step.number.slice(0, -1) : step.number;
           return (
-            <li class="border-b border-border py-7 sm:py-9">
+            <li {...editable(step)} class="border-b border-border py-7 sm:py-9">
               <div class="flex items-baseline gap-4">
                 <span class="body-sm tabular-nums text-accent-strong">
                   {number}

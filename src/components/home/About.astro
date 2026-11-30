@@ -2,6 +2,7 @@
 import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
 import SmartImage from "@/components/fundations/elements/SmartImage.astro";
 import { isExternal } from "@/lib/content";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -11,7 +12,7 @@ interface Props {
 const { about } = Astro.props;
 ---
 
-<section id="a-propos" aria-labelledby="about-title" class="bg-muted/55 py-20 sm:py-28 lg:py-36">
+<section {...editable(about)} id="a-propos" aria-labelledby="about-title" class="bg-muted/55 py-20 sm:py-28 lg:py-36">
   <div class="shell">
     <SectionHeading id="about-title" title={about.title} class="display-lg" />
 
@@ -39,6 +40,7 @@ const { about } = Astro.props;
           </div>
           <figcaption class="body-xs mt-3 text-muted-foreground">
             <a
+              {...editable(about.credit)}
               href={about.credit.href}
               target={isExternal(about.credit.href) ? "_blank" : undefined}
               rel={isExternal(about.credit.href) ? "noopener noreferrer" : undefined}
@@ -53,7 +55,7 @@ const { about } = Astro.props;
       <div class="lg:col-span-6 lg:col-start-7">
         {
           about.blocks.map((block, index) => (
-            <div class:list={["border-t border-border pt-7", index > 0 && "mt-10"]}>
+            <div {...editable(block)} class:list={["border-t border-border pt-7", index > 0 && "mt-10"]}>
               <h3 class="display-sm max-w-lg">{block.title}</h3>
               <div class="mt-5 flex flex-col gap-4">
                 {block.paragraphs.map((paragraph) => (

@@ -1,6 +1,7 @@
 ---
 import CtaLink from "@/components/fundations/elements/CtaLink.astro";
 import SectionHeading from "@/components/fundations/elements/SectionHeading.astro";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -10,7 +11,7 @@ interface Props {
 const { faq } = Astro.props;
 ---
 
-<section id="faq" aria-labelledby="faq-title" class="bg-muted/55 py-20 sm:py-28 lg:py-36">
+<section {...editable(faq)} id="faq" aria-labelledby="faq-title" class="bg-muted/55 py-20 sm:py-28 lg:py-36">
   <div class="shell">
     <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
       <div class="lg:col-span-4">
@@ -24,7 +25,7 @@ const { faq } = Astro.props;
     <dl class="mt-12 border-t border-border lg:mt-16">
       {
         faq.items.map((item) => (
-          <div class="grid gap-4 border-b border-border py-7 sm:py-9 lg:grid-cols-12 lg:gap-8">
+          <div {...editable(item)} class="grid gap-4 border-b border-border py-7 sm:py-9 lg:grid-cols-12 lg:gap-8">
             <dt class="display-sm max-w-xl lg:col-span-5">{item.question}</dt>
             <dd
               class="prose-faq body-sm max-w-2xl lg:col-span-6 lg:col-start-7"

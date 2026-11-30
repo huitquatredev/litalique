@@ -1,6 +1,7 @@
 ---
 import SmartImage from "@/components/fundations/elements/SmartImage.astro";
 import { isExternal } from "@/lib/content";
+import { editable } from "@/lib/storyblok";
 import type { HomeContent } from "@/lib/types";
 
 interface Props {
@@ -10,7 +11,7 @@ interface Props {
 const { nav } = Astro.props;
 ---
 
-<header class="sticky top-0 z-50 bg-background/90 backdrop-blur-md">
+<header {...editable(nav)} class="sticky top-0 z-50 bg-background/90 backdrop-blur-md">
   <div class="shell flex h-20 items-center justify-between gap-6">
     <a
       href="/"
@@ -34,6 +35,7 @@ const { nav } = Astro.props;
           nav.links.map((link) => (
             <li>
               <a
+                {...editable(link)}
                 href={link.href}
                 class="body-sm font-medium transition-colors duration-200 hover:text-accent-strong"
                 target={isExternal(link.href) && link.href.startsWith("http") ? "_blank" : undefined}
@@ -53,6 +55,7 @@ const { nav } = Astro.props;
 
     <div class="flex items-center gap-4">
       <a
+        {...editable(nav.cta)}
         href={nav.cta.href}
         class="hidden rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background sm:inline-flex"
       >
@@ -108,6 +111,7 @@ const { nav } = Astro.props;
             nav.links.map((link) => (
               <li>
                 <a
+                  {...editable(link)}
                   href={link.href}
                   class="display-lg block py-2 transition-colors duration-200 hover:text-accent-strong"
                   target={isExternal(link.href) && link.href.startsWith("http") ? "_blank" : undefined}
@@ -127,6 +131,7 @@ const { nav } = Astro.props;
 
       <div class="mt-auto flex flex-col gap-4 pt-12">
         <a
+          {...editable(nav.cta)}
           href={nav.cta.href}
           class="inline-flex w-full items-center justify-center rounded-full bg-accent px-6 py-4 text-base font-medium text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background"
         >

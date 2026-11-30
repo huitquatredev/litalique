@@ -53,5 +53,14 @@ from the CMS instead. `src/lib/content.ts` accepts both.
   Storyblok for the draft story on each request and loads the Storyblok visual
   editor bridge, so clicking a block in the editor refreshes the page.
 
+In preview mode, every block root gets the `storyblokEditable()` attributes
+(`data-blok-c` / `data-blok-uid`). The bridge is provided by
+`<StoryblokPreview liveUpdate />`, and `src/middleware.ts` stores live-preview
+payloads for `getPayload()` so unsaved edits render immediately.
+
+Storyblok opens the editor at `/home` (space domain + story slug). That route
+renders the same page as `/`, canonicalises to `/` and is excluded from the
+sitemap.
+
 Preview responses are sent with `Cache-Control: no-store`; production SSR
 responses use a short `s-maxage` with stale-while-revalidate.

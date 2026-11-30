@@ -3,6 +3,7 @@ import "@/styles/global.css";
 import BaseHead from "@/components/fundations/head/BaseHead.astro";
 import Navigation from "@/components/global/Navigation.astro";
 import Footer from "@/components/global/Footer.astro";
+import { StoryblokPreview } from "@storyblok/astro";
 import { isPreview } from "@/lib/content";
 import type { HomeContent } from "@/lib/types";
 
@@ -40,21 +41,6 @@ const { content, noindex = false, canonicalPath } = Astro.props;
 
     <Footer footer={content.footer} />
 
-    {
-      isPreview && (
-        <script is:inline>
-          (() => {
-            if (window.parent === window) return;
-            const script = document.createElement("script");
-            script.src = "https://app.storyblok.com/f/storyblok-v2-latest.js";
-            script.onload = () => {
-              const bridge = new window.StoryblokBridge();
-              bridge.on(["published", "change"], () => window.location.reload());
-            };
-            document.head.appendChild(script);
-          })();
-        </script>
-      )
-    }
+    {isPreview && <StoryblokPreview liveUpdate />}
   </body>
 </html>
