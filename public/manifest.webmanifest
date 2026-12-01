@@ -4,8 +4,8 @@
   "description": "Identité visuelle, supports print et web design près d'Avignon.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f5ef",
-  "theme_color": "#f6f5ef",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "/icon.svg",
