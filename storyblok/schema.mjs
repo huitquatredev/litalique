@@ -1,9 +1,12 @@
 const text = (display_name, extra = {}) => ({ type: "text", display_name, ...extra });
 const textarea = (display_name, extra = {}) => ({ type: "textarea", display_name, ...extra });
-// Images are stored as URLs (Storyblok asset URL, CDN URL or a local filename
-// from src/images, e.g. "hero.webp"). A text field keeps the seed portable and
-// still lets editors paste an asset URL from the Storyblok asset library.
-const asset = (display_name) => ({ type: "text", display_name: `${display_name} (URL ou fichier)` });
+// Image fields use Storyblok's Asset field type. The seed stores the complete
+// asset object (id, filename, alt, focus, metadata) returned by the asset API.
+const asset = (display_name) => ({
+  type: "asset",
+  display_name,
+  filetypes: ["images"],
+});
 const boolean = (display_name) => ({ type: "boolean", display_name });
 const link = (display_name, maximum) => ({
   type: "bloks",

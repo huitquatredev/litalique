@@ -145,11 +145,45 @@ for (const path of [...paths].sort()) {
   uploaded += 1;
 }
 
-// Keep the mapping usable by the seed script, and by a human reading the repo.
+// Keep the mapping usable by the image component and by a human reading the repo.
 await writeFile(
   new URL("../src/data/storyblok-assets.json", import.meta.url),
   `${JSON.stringify(mapping, null, 2)}\n`,
 );
 
+// The seed stores complete Asset field objects in Storyblok, not plain URLs.
+const finalAssets = await request("/assets?per_page=100");
+const byUrl = new Map(
+  (finalAssets.assets ?? [])
+    .filter((asset) => asset.filename && !asset.deleted_at)
+    .map((asset) => [asset.filename, asset]),
+);
+
+const objects = {};
+for (const [path, url] of Object.entries(mapping)) {
+  const asset = byUrl.get(url);
+  if (!asset) {
+    console.warn(`  missing asset record for ${path} (${url})`);
+    continue;
+  }
+  objects[path] = {
+    id: asset.id,
+    alt: asset.alt ?? "",
+    name: asset.short_filename || basename(asset.filename),
+    focus: asset.focus ?? "",
+    title: asset.title ?? "",
+    filename: asset.filename,
+    copyright: asset.copyright ?? "",
+    fieldtype: "asset",
+    meta_data: asset.meta_data ?? {},
+  };
+}
+
+await writeFile(
+  new URL("../src/data/storyblok-asset-objects.json", import.meta.url),
+  `${JSON.stringify(objects, null, 2)}\n`,
+);
+
 console.log(`✓ ${uploaded} uploaded, ${Object.keys(mapping).length} images mapped`);
 console.log("  src/data/storyblok-assets.json");
+console.log("  src/data/storyblok-asset-objects.json");

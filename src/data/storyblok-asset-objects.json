@@ -1,0 +1,327 @@
+{
+  "/og.jpg": {
+    "id": 247269025586954,
+    "alt": "",
+    "name": "og.jpg",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/74575/f8b0b58849/og.jpg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "1200x630"
+    }
+  },
+  "articles/catalogue.webp": {
+    "id": 247269030989579,
+    "alt": "",
+    "name": "articles-catalogue.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/12056/dc8e6619d7/articles-catalogue.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x266"
+    }
+  },
+  "articles/supports.webp": {
+    "id": 247269034663692,
+    "alt": "",
+    "name": "articles-supports.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/17860/d766c8d68d/articles-supports.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x266"
+    }
+  },
+  "articles/ux.webp": {
+    "id": 247269038178061,
+    "alt": "",
+    "name": "articles-ux.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/17446/460f9eb6b8/articles-ux.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x266"
+    }
+  },
+  "hero.webp": {
+    "id": 247269041782543,
+    "alt": "",
+    "name": "hero.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/63428/13c8392302/hero.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "966x870"
+    }
+  },
+  "labels/ecotransition.png": {
+    "id": 247269046066960,
+    "alt": "",
+    "name": "labels-ecotransition.png",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/2134/e06f81b2f0/labels-ecotransition.png",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "53x53"
+    }
+  },
+  "labels/entreprises.png": {
+    "id": 247269049753361,
+    "alt": "",
+    "name": "labels-entreprises.png",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/2150/c1320f5d66/labels-entreprises.png",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "52x52"
+    }
+  },
+  "labels/google.webp": {
+    "id": 247269052960530,
+    "alt": "",
+    "name": "labels-google.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/4332/10d6e408e5/labels-google.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "400x111"
+    }
+  },
+  "labels/greenr.png": {
+    "id": 247269056298772,
+    "alt": "",
+    "name": "labels-greenr.png",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/3308/5a578044a1/labels-greenr.png",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "249x100"
+    }
+  },
+  "logo-dark.svg": {
+    "id": 247269059706645,
+    "alt": "",
+    "name": "logo-dark.svg",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/12180/e3c8cab9b0/logo-dark.svg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "300x300"
+    }
+  },
+  "logo-white.svg": {
+    "id": 247269063372567,
+    "alt": "",
+    "name": "logo-white.svg",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/10971/c59e1d3f6a/logo-white.svg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "200x200"
+    }
+  },
+  "portrait.webp": {
+    "id": 247269066915608,
+    "alt": "",
+    "name": "portrait.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/21646/db56db25f3/portrait.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "768x512"
+    }
+  },
+  "services/communication.webp": {
+    "id": 247269071400729,
+    "alt": "",
+    "name": "services-communication.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/72092/7c2c571523/services-communication.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "756x755"
+    }
+  },
+  "services/identite.webp": {
+    "id": 247269075316506,
+    "alt": "",
+    "name": "services-identite.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/38958/2c48ed1bad/services-identite.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "756x756"
+    }
+  },
+  "services/produits.webp": {
+    "id": 247269077638939,
+    "alt": "",
+    "name": "services-produits.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/41978/079847ccf7/services-produits.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "800x800"
+    }
+  },
+  "services/web.webp": {
+    "id": 247269081476892,
+    "alt": "",
+    "name": "services-web.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/29062/3ce876c1ba/services-web.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "756x755"
+    }
+  },
+  "wordmark-dark.svg": {
+    "id": 247269085503262,
+    "alt": "",
+    "name": "wordmark-dark.svg",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/4523/2fe703473e/wordmark-dark.svg",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "158x84"
+    }
+  },
+  "work/app-01.webp": {
+    "id": 247269089025823,
+    "alt": "",
+    "name": "work-app-01.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/12496/7b13fa7475/work-app-01.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x523"
+    }
+  },
+  "work/app-02.webp": {
+    "id": 247269092904736,
+    "alt": "",
+    "name": "work-app-02.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/27324/803afbfea2/work-app-02.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x523"
+    }
+  },
+  "work/boite.webp": {
+    "id": 247269096341281,
+    "alt": "",
+    "name": "work-boite.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/16472/e33b237f81/work-boite.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "667x667"
+    }
+  },
+  "work/bouteille.webp": {
+    "id": 247269099425570,
+    "alt": "",
+    "name": "work-bouteille.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/7192/8bf7eed3fe/work-bouteille.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x523"
+    }
+  },
+  "work/cartes.webp": {
+    "id": 247269103107875,
+    "alt": "",
+    "name": "work-cartes.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/59764/b5fd9e456a/work-cartes.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "667x667"
+    }
+  },
+  "work/papeterie.webp": {
+    "id": 247269107089188,
+    "alt": "",
+    "name": "work-papeterie.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/10944/59bb2bbc46/work-papeterie.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "667x667"
+    }
+  },
+  "work/produits.webp": {
+    "id": 247269110664997,
+    "alt": "",
+    "name": "work-produits.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/17478/abd126b863/work-produits.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "425x523"
+    }
+  },
+  "work/site.webp": {
+    "id": 247269114347302,
+    "alt": "",
+    "name": "work-site.webp",
+    "focus": "",
+    "title": "",
+    "filename": "https://a.storyblok.com/f/296929083754281/58166/6d76059a14/work-site.webp",
+    "copyright": "",
+    "fieldtype": "asset",
+    "meta_data": {
+      "size": "768x467"
+    }
+  }
+}

@@ -31,15 +31,21 @@ if (!dryRun && (!token || !spaceId)) {
 
 const home = JSON.parse(await readFile(new URL("../src/data/home.json", import.meta.url), "utf8"));
 
-let assets = {};
+let assetObjects = {};
+let assetUrls = {};
 try {
-  assets = JSON.parse(await readFile(new URL("../src/data/storyblok-assets.json", import.meta.url), "utf8"));
+  assetObjects = JSON.parse(
+    await readFile(new URL("../src/data/storyblok-asset-objects.json", import.meta.url), "utf8"),
+  );
+  assetUrls = JSON.parse(
+    await readFile(new URL("../src/data/storyblok-assets.json", import.meta.url), "utf8"),
+  );
 } catch {
   // No uploaded assets yet: keep the local filenames.
 }
 
 function withAssets(value) {
-  if (typeof value === "string") return assets[value] ?? value;
+  if (typeof value === "string") return assetObjects[value] ?? assetUrls[value] ?? value;
   if (Array.isArray(value)) return value.map(withAssets);
   if (value && typeof value === "object") {
     return Object.fromEntries(Object.entries(value).map(([key, entry]) => [key, withAssets(entry)]));

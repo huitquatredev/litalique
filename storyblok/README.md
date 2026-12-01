@@ -37,11 +37,12 @@ publishes it. Use `node scripts/seed-storyblok.mjs --dry-run` to see the
 payload without calling the API. The Management API is limited to 6 requests
 per second; the script throttles and retries automatically.
 
-Image fields are text fields so the seed never depends on an asset upload.
-They accept a Storyblok asset URL, any CDN URL, or a local filename such as
-`hero.webp` / `services/identite.webp`. The defaults in `src/data/home.json` use
-local files; paste an asset URL from the Storyblok library to manage the image
-from the CMS instead. `src/lib/content.ts` accepts both.
+Image fields use Storyblok's **Asset** field type. `storyblok:assets` writes
+both `src/data/storyblok-assets.json` (local filename → CDN URL, used by the
+page for dimensions/responsive URLs) and
+`src/data/storyblok-asset-objects.json` (local filename → complete Asset field
+object). `storyblok:seed` stores the full asset objects in the story, so
+editors get the normal Storyblok image picker with the uploaded file selected.
 
 ## Preview / production
 
